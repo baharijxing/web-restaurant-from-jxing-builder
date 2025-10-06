@@ -1,6 +1,6 @@
 # web-restaurant-from-jxing-builder
 
-🍕 Design a restaurant website with menu, buat hero sectionnya saja dulu 
+perbaiki desian hero nyaa
 
 ## 🚀 Generated with AI
 
